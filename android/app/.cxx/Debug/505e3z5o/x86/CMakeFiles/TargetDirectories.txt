@@ -1,0 +1,2 @@
+D:/src/todos applications/weth_app/android/app/.cxx/Debug/505e3z5o/x86/CMakeFiles/edit_cache.dir
+D:/src/todos applications/weth_app/android/app/.cxx/Debug/505e3z5o/x86/CMakeFiles/rebuild_cache.dir
